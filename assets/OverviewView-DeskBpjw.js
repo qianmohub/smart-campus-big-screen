@@ -1,0 +1,1 @@
+import{C as a,P as t}from"./CampusMap-DtX1heQg.js";import{o,c as s,b as e,w as r}from"./index-CKE7O2aj.js";const c={class:"overview-layout"},m={__name:"OverviewView",setup(l){return(n,_)=>(o(),s("div",c,[e(t,null,{default:r(()=>[e(a,{"label-font-size":15})]),_:1})]))}};export{m as default};
